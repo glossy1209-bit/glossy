@@ -81,7 +81,9 @@ export default function Layout() {
         </div>
         <div>
           <b>Need help?</b>
-          <a href="mailto:hello@theglossychain.com">hello@theglossychain.com</a>
+          <a href="https://www.instagram.com/theglossychain?dmpr=bGZvdDIxamxtM2h6" target="_blank" rel="noopener noreferrer">
+            Message us on Instagram
+          </a>
           <Link to="/track">Track order</Link>
         </div>
         <div className="copyright">
